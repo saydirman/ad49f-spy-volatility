@@ -21,6 +21,8 @@ The chart and CSV files use the original Turkish labels. “Dinamik” means dyn
 
 ## Reproduce the results
 
+The final report cites [revision 2c2d96e](https://github.com/saydirman/ad49f-spy-volatility/tree/2c2d96e4af2650c46de939c866ff2d2bff1f3fec). Its first two commands reproduce all eight result files. We added the [independent check](https://github.com/saydirman/ad49f-spy-volatility/blob/7e29bdf6aaedf2d3290eb3b9baea5f7e1aaeba37/verify.py) in revision `7e29bdf`. Both revisions contain identical data, simulation code and results.
+
 Use Python 3.9 or later with the standard library. Run these commands from the repository root in order.
 
 ```sh
@@ -74,4 +76,4 @@ Altan Özözen, Özgür Tülüce and Ahmet Turgutalp contributed equally across 
 
 We recorded the original strategy in [commit 94e1d37](https://github.com/saydirman/ad49f-spy-volatility/commit/94e1d37e45cabadf71910bae0852201570ccbf2f) under the name AD49F. Codex made the initial code, analysis and README commits on the team's behalf.
 
-We used Codex to reproduce the backtest, verify the calculations and analyze selected years and alternative volatility windows. Claude helped prepare the presentation and draft the report.
+We used Codex to reproduce the backtest, verify the calculations, analyze selected years and alternative volatility windows, and write the final report. We used Claude to prepare the presentation.
