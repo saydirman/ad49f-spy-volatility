@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" fill="#20354a">
+<text x="90" y="40" font-size="26" font-weight="bold">Uygulanan SPY hedefi (%) · 2020–2025</text>
+<path d="M90 445.0h865" stroke="#dce3e9"/><text x="78" text-anchor="end" y="450.0">0</text>
+<path d="M90 377.0h865" stroke="#dce3e9"/><text x="78" text-anchor="end" y="382.0">20</text>
+<path d="M90 309.0h865" stroke="#dce3e9"/><text x="78" text-anchor="end" y="314.0">40</text>
+<path d="M90 241.0h865" stroke="#dce3e9"/><text x="78" text-anchor="end" y="246.0">60</text>
+<path d="M90 173.0h865" stroke="#dce3e9"/><text x="78" text-anchor="end" y="178.0">80</text>
+<path d="M90 105.0h865" stroke="#dce3e9"/><text x="78" text-anchor="end" y="110.0">100</text>
+<text x="90.39461678832117" y="475">2020</text>
+<text x="234.82436131386862" y="475">2021</text>
+<text x="378.8594890510949" y="475">2022</text>
+<text x="522.8946167883212" y="475">2023</text>
+<text x="666.9297445255474" y="475">2024</text>
+<text x="811.3594890510949" y="475">2025</text>
+<text x="90" y="78" font-weight="bold" fill="#006c77">Dinamik · 10 bp</text>
+<path d="M90.79 105.00 H103.42V161.41 H114.47V307.81 H126.30V408.12 H138.14V352.66 H150.38V293.26 H162.21V331.92 H175.24V194.49 H186.68V105.00 H198.52V307.62 H211.15V283.11 H222.59V235.80 H236.01V105.00 H247.06V237.35 H258.11V231.43 H270.34V204.28 H282.97V115.26 H294.41V202.84 H306.25V105.00 H318.88V150.24 H330.72V105.00 H342.55V184.56 H354.79V126.77 H366.63V185.75 H379.65V238.33 H391.09V262.94 H402.14V296.60 H414.38V300.02 H426.61V308.66 H438.45V338.78 H450.29V333.24 H462.52V267.66 H474.75V272.21 H487.38V305.49 H498.82V320.71 H510.66V325.75 H523.68V260.76 H535.13V240.10 H546.18V234.88 H559.20V261.49 H570.25V175.90 H582.48V177.89 H595.11V121.39 H606.55V105.00 H618.79V166.29 H631.02V133.50 H642.86V201.24 H654.70V142.64 H667.32V105.00 H679.16V141.71 H690.61V164.88 H702.84V105.00 H714.68V197.76 H727.70V105.00 H738.75V105.00 H750.98V216.84 H764.01V252.79 H775.05V195.49 H787.29V149.52 H799.52V159.01 H811.75V212.84 H824.38V201.17 H835.43V181.18 H846.88V279.21 H858.71V382.10 H871.34V248.89 H882.79V105.00 H895.02V105.00 H907.65V119.09 H919.09V105.00 H932.11V213.90 H943.16V218.03H955" fill="none" stroke="#006c77" stroke-width="2.5" stroke-linejoin="round"/>
+</g></svg>
